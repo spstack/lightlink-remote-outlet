@@ -2920,6 +2920,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Only one cap \nis necessary"
+		(exclude_from_sim no)
+		(at 192.532 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "05a256c0-9066-4adb-b597-b8729e68ed2b")
+	)
 	(text "Non-Isolated 12V Regulator"
 		(exclude_from_sim no)
 		(at 101.6 22.86 0)
@@ -4930,7 +4940,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "2dc3142a-0189-43b2-919b-ef1f56e5012f")
 		(property "Reference" "C4"
 			(at 205.74 47.625 0)
@@ -6065,8 +6075,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RLB0914-102KL"
 			(at 194.31 41.91 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6353,7 +6364,7 @@
 				)
 			)
 		)
-		(property "Value" "43"
+		(property "Value" "47"
 			(at 82.55 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6363,7 +6374,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P5.08mm_Vertical"
 			(at 82.804 33.274 90)
 			(hide yes)
 			(show_name no)
@@ -6385,7 +6396,7 @@
 				)
 			)
 		)
-		(property "Description" "Must be pulse withstanding"
+		(property "Description" "pulse withstanding"
 			(at 82.55 34.29 0)
 			(hide yes)
 			(show_name no)
