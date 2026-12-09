@@ -581,7 +581,7 @@
       "netlist": "",
       "plot": "Gerbers/",
       "specctra_dsn": "",
-      "step": "RemoteOutlet.step",
+      "step": "outputs/Lightlink_revA1.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
